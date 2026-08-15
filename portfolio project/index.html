@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>CM Muhammad Ihzan | Mechanical Engineering & CAD Portfolio</title>
+  <meta name="description" content="Portfolio of CM Muhammad Ihzan, B.Tech Mechanical Engineering student at Rajiv Gandhi Institute of Technology. Specializing in 3D CAD modeling, automotive engineering, buggy & E-Baja powertrain vehicle design, and hands-on prototyping.">
+  <meta name="keywords" content="CM Muhammad Ihzan, Ihzanmhd, Mechanical Engineering, Rajiv Gandhi Institute of Technology, CAD Design, SolidWorks, CATIA, E-Baja Powertrain System, Buggy Design, Automotive Engineering, Kerala">
+  <meta name="author" content="CM Muhammad Ihzan">
+
+  <!-- Open Graph & Social Preview -->
+  <meta property="og:title" content="CM Muhammad Ihzan | Mechanical Engineering & CAD Portfolio">
+  <meta property="og:description" content="Explore 3D CAD designs, automotive engineering, and off-road buggy & E-Baja powertrain systems by CM Muhammad Ihzan at Rajiv Gandhi Institute of Technology.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Space Grotesk, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="brand-logo">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </div>
+        <span>IHZAN<span style="color: var(--accent-cyan);">MHD</span></span>
+        <span class="brand-tag">RIT</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#skills" class="nav-link">3D CAD Skills</a>
+        <a href="#social-hub" class="nav-link">Connect</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <button class="btn btn-icon-only theme-toggle-btn" id="themeToggleBtn" title="Toggle Blueprint / Dark Mode" aria-label="Toggle Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <span>Contact Me</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Open Navigation Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       HERO SECTION
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Text & Pitch -->
+        <div class="hero-content">
+          <div class="hero-badge-container">
+            <span class="section-tag">Mechanical Engineering Portfolio</span>
+            <div class="institute-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Rajiv Gandhi Institute of Technology (RIT)</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="name-highlight">CM Muhammad Ihzan</span>
+          </h1>
+
+          <div class="hero-typing-wrap">
+            <span style="color: var(--text-secondary);">&gt;</span>
+            <span id="typingText"></span>
+            <span class="typing-cursor"></span>
+          </div>
+
+          <p class="hero-desc">
+            Passionate about how machines, vehicles, and complex mechanical systems are engineered from first principles. Dedicated to precision <strong>3D CAD designing</strong>, <strong>automotive engineering</strong>, and hands-on mechanical innovation for off-road buggy and <strong>E-Baja powertrain systems</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#about" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 17 22 12"></polyline>
+              </svg>
+              <span>About Me</span>
+            </a>
+
+            <a href="#skills" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+              </svg>
+              <span>3D CAD Suite</span>
+            </a>
+
+            <a href="#contact" class="btn btn-amber">
+              <span>Contact Channels</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Ribbon -->
+          <div class="hero-stats-ribbon">
+            <div class="stat-item">
+              <span class="stat-number">Multiple</span>
+              <span class="stat-label">CAD Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">E-Baja</span>
+              <span class="stat-label">Powertrain System</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">SolidWorks</span>
+              <span class="stat-label">3D CAD</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Hands-On</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="hero-visual-card">
+          <div class="hero-card-header">
+            <span class="cad-badge">CAD WORKSTATION ACTIVE</span>
+            <span>SOLIDWORKS 2024 / 3D CAD</span>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <img src="assets/images/hero_cad_blueprint.jpg" alt="Mechanical Engineering CAD Workstation & Blueprint">
+            <div class="cad-overlay-telemetry">
+              <span>MODEL: <strong style="color:#fff;">E-BAJA POWERTRAIN SYSTEM</strong></span>
+              <span class="telemetry-tag">STATUS: 3D CAD VERIFIED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       ABOUT ME SECTION
+       ======================================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Engineering with <span class="highlight">Precision & Passion</span></h2>
+        <p class="section-subtitle">
+          Merging rigorous theoretical fundamentals from Rajiv Gandhi Institute of Technology with practical, hands-on mechanical innovation.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Profile Identity Card -->
+        <div class="about-profile-card">
+          <div class="profile-avatar-box">
+            <img src="assets/images/profile_avatar.jpg" alt="CM Muhammad Ihzan Portrait">
+          </div>
+
+          <h3 class="profile-name">CM Muhammad Ihzan</h3>
+          <p class="profile-role">B.Tech Mechanical Engineering</p>
+          
+          <div class="profile-college">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span>Rajiv Gandhi Institute of Technology</span>
+          </div>
+
+          <div class="profile-quick-details">
+            <div class="detail-row">
+              <span class="detail-label">Degree:</span>
+              <span class="detail-val">B.Tech Mechanical</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Location:</span>
+              <span class="detail-val">Kottayam, Kerala, India</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Specialization:</span>
+              <span class="detail-val">3D CAD Designing</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Focus Area:</span>
+              <span class="detail-val">E-Baja Powertrain Systems</span>
+            </div>
+          </div>
+
+          <div class="social-pill-group">
+            <a href="https://www.linkedin.com/in/cm-muhammad-ihzan" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 0 0 1.64-1.64 1.64 1.64 0 0 0-1.64-1.64 1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64m1.39 9.74v-8.37H5.07v8.37h2.78Z"/>
+              </svg>
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-pill" title="Instagram Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+
+            <a href="mailto:ihzanmhd2@gmail.com" class="social-pill" title="Email Direct">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Narrative & Pillars -->
+        <div class="about-narrative">
+          <p class="about-intro-lead">
+            I chose <strong>Mechanical Engineering</strong> because I have always been deeply fascinated by how machines, vehicles, and complex mechanical systems are conceived, designed, and transformed from blueprint concepts into high-performance physical reality.
+          </p>
+
+          <p class="about-text">
+            Studying at <strong>Rajiv Gandhi Institute of Technology (RIT)</strong> has provided me with a solid technical foundation in kinematics, thermodynamics, machine design, and structural mechanics. What excites me the most is applying this knowledge to practical, hands-on engineering challenges—specifically in <strong>3D CAD designing</strong>, <strong>automotive engineering</strong>, and off-road collegiate vehicles like <strong>All-Terrain Buggies and E-Baja powertrain systems</strong>.
+          </p>
+
+          <p class="about-text">
+            Whether it is modeling complex multi-stage gearboxes in SolidWorks, designing electric motor mounting configurations for E-Baja vehicles, or engaging in workshop fabrication and component assembly, I thrive at the intersection of digital 3D CAD design and physical mechanics.
+          </p>
+
+          <!-- 3 Core Pillars -->
+          <div class="pillars-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <h4 class="pillar-title">3D CAD Designing</h4>
+              <p class="pillar-desc">
+                Proficient in SolidWorks, and CATIA and production drafting.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </div>
+              <h4 class="pillar-title">E-Baja Powertrain Systems</h4>
+              <p class="pillar-desc">
+                Designing electric powertrain integration, motor-reduction gearbox packaging, high-voltage battery enclosures, and drivetrain torque delivery.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <h4 class="pillar-title">Hands-On Prototyping</h4>
+              <p class="pillar-desc">
+                Bridging digital 3D CAD models to reality with workshop fabrication, precision component alignment, assembly, and 3D printing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SKILLS & 3D CAD SUITE SECTION
+       ======================================================================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CAD Core</span>
+        <h2 class="section-title">3D CAD <span class="highlight">Software & Capabilities</span></h2>
+        <p class="section-subtitle">
+          Dedicated proficiency across industry-standard 3D CAD modeling software, mechanical assemblies, and engineering drafting.
+        </p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <!-- Single Focused Card: CAD Software Suite -->
+        <div class="skill-group-card">
+          <div class="skill-group-header">
+            <div class="skill-group-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg>
+            </div>
+            <h3 class="skill-group-title">3D CAD Software Suite</h3>
+          </div>
+
+          <div class="skill-meter-item">
+            <div class="skill-info">
+              <span class="skill-name">SolidWorks (Part, Assembly, Weldments & Sheet Metal)</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="95%"></div>
+            </div>
+          </div>
+
+          <div class="skill-meter-item">
+            <div class="skill-info">
+              <span class="skill-name">CATIA V5 (3D Part Design & Surface Modeling)</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90%"></div>
+            </div>
+          </div>
+
+          <div class="skill-tags-cloud" style="margin-top: 1.5rem;">
+            <span class="skill-tag">SolidWorks 2024</span>
+            <span class="skill-tag">CATIA V5</span>
+            <span class="skill-tag">3D Mechanical Assemblies</span>
+            <span class="skill-tag">Weldments & Sheet Metal</span>
+            <span class="skill-tag">Production Drafting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       LINKEDIN & INSTAGRAM CONNECT HUB
+       ======================================================================== -->
+  <section class="section" id="social-hub">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Social Profiles</span>
+        <h2 class="section-title">Connect on <span class="highlight">LinkedIn & Instagram</span></h2>
+        <p class="section-subtitle">
+          Follow my latest mechanical engineering updates, CAD designs, and automotive project development.
+        </p>
+      </div>
+
+      <div class="social-hub-grid">
+        <!-- LinkedIn Profile Card -->
+        <div class="social-hub-card linkedin">
+          <div class="social-icon-wrapper">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 0 0 1.64-1.64 1.64 1.64 0 0 0-1.64-1.64 1.64 1.64 0 0 0-1.64 1.64c0 .91.73 1.64 1.64 1.64m1.39 9.74v-8.37H5.07v8.37h2.78Z"/>
+            </svg>
+          </div>
+
+          <div class="social-content">
+            <h3 class="social-network-title">LinkedIn Network</h3>
+            <p class="social-handle">@cm-muhammad-ihzan</p>
+            <p class="social-desc">
+              Connect professionally for mechanical engineering internships, automotive design collaborations, and CAD opportunities.
+            </p>
+            <a href="https://www.linkedin.com/in/cm-muhammad-ihzan" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <span>View LinkedIn Profile</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Instagram Profile Card -->
+        <div class="social-hub-card instagram">
+          <div class="social-icon-wrapper">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </div>
+
+          <div class="social-content">
+            <h3 class="social-network-title">Instagram Feed</h3>
+            <p class="social-handle">@ihzan_</p>
+            <p class="social-desc">
+              Behind-the-scenes glimpses of CAD modeling, vehicle assemblies, and campus life at RIT Kottayam.
+            </p>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <span>Follow on Instagram</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CONTACT DETAILS SECTION
+       ======================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Direct Channels</span>
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <p class="section-subtitle">
+          Interested in discussing 3D CAD modeling, automotive engineering, internships, or academic collaboration? Reach out directly below.
+        </p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="contact-card">
+          <h3 class="contact-card-title" style="text-align: center; margin-bottom: 2rem;">Contact Channels</h3>
+
+          <div class="contact-method-list">
+            <div class="contact-method-item">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+              </div>
+              <div>
+                <p class="contact-method-label">Direct Email</p>
+                <a href="mailto:ihzanmhd2@gmail.com" class="contact-method-val">ihzanmhd2@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-method-item">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <div>
+                <p class="contact-method-label">Institution</p>
+                <p class="contact-method-val">Rajiv Gandhi Institute of Technology (RIT)</p>
+              </div>
+            </div>
+
+            <div class="contact-method-item">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <p class="contact-method-label">Location</p>
+                <p class="contact-method-val">Kottayam, Kerala, India</p>
+              </div>
+            </div>
+
+            <div class="contact-method-item">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+              </div>
+              <div>
+                <p class="contact-method-label">Availability</p>
+                <p class="contact-method-val">Open for Internships & Mechanical CAD Projects</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle);">
+            <a href="mailto:ihzanmhd2@gmail.com" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+              <span>Send Direct Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#hero" class="brand-logo" style="margin-bottom: 0.75rem;">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            </div>
+            <span>IHZAN<span style="color: var(--accent-cyan);">MHD</span></span>
+          </a>
+          <p class="footer-brand-desc">
+            B.Tech Mechanical Engineering student at Rajiv Gandhi Institute of Technology. Dedicated to 3D CAD design, automotive innovations, and E-Baja powertrain systems.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Navigation</h4>
+          <div class="footer-link-list">
+            <a href="#about" class="footer-link">About Me</a>
+            <a href="#skills" class="footer-link">3D CAD Skills</a>
+            <a href="#social-hub" class="footer-link">Social Connect</a>
+            <a href="#contact" class="footer-link">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Engineering Specializations</h4>
+          <div class="footer-link-list">
+            <span class="footer-link">3D Parametric CAD Modeling</span>
+            <span class="footer-link">E-Baja Powertrain Systems</span>
+            <span class="footer-link">Automotive Engineering</span>
+            <span class="footer-link">SolidWorks & CATIA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CM Muhammad Ihzan. All rights reserved. Rajiv Gandhi Institute of Technology.</p>
+        <button class="back-to-top-btn" id="backToTopBtn" title="Back to Top" aria-label="Back to top">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
